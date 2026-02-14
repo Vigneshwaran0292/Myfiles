@@ -2,3 +2,5 @@ I'm writing my first line of code.
 Adding a new file to my code. 
 Hello viki.
 Added a line.
+New line1.
+New line2.
